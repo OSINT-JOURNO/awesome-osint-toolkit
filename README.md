@@ -27,6 +27,7 @@ Leverage these search engines to uncover valuable information across the interne
 - **[Google](https://www.google.com)** – The most widely used search engine.
 - **[Bing](https://www.bing.com)** – Microsoft's search engine.
 - **[DuckDuckGo](https://duckduckgo.com)** – A privacy-focused search engine.
+- **[Albis](https://www.albis.news/media-literacy?utm_source=github&utm_medium=awesome-list&utm_campaign=osint_journo_toolkit)** – Free news-discovery and media-literacy resource for comparing public coverage gaps, source diversity, and framing across stories.
 - **[Yandex](https://www.yandex.com)** – A Russian search engine.
 - **[Shodan](https://www.shodan.io)** – A search engine for internet-connected devices.
 - **[Censys](https://censys.io)** – A search engine for discovering devices and networks exposed to the internet.
